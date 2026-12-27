@@ -1,0 +1,6 @@
+rule,destination,rows,revenue,share_of_raw_rows_%
+1. Exact duplicates,removed,34335,431716.87,3.22
+2. Fees and admin lines,removed,5699,-73551.98,0.53
+3. Cancelled invoices,returns table,17916,-716532.13,1.68
+4. Stock write-offs (qty <= 0),removed,3393,0.0,0.32
+5. Price <= 0,removed,2594,0.0,0.24
